@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "393588500503",
+    "firebase_url": "https://aegis-ai-c227f-default-rtdb.firebaseio.com",
+    "project_id": "aegis-ai-c227f",
+    "storage_bucket": "aegis-ai-c227f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393588500503:android:37ad7b6c0bec0657c7d452",
+        "android_client_info": {
+          "package_name": "com.atreyee.safetyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoMwmWqteIoYbCh6IHPfkrE9leMbApG_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
